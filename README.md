@@ -1,2 +1,2 @@
 # geeeekegeeeeke.github.io
-github pages的使用方法
+https://letere-gzj.github.io/hugo-stack/p/hugo/custom-blog/ github pages的使用方法参考教程
